@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+map.md
+.DS_Store
